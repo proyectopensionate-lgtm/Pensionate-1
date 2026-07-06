@@ -1,0 +1,6 @@
+{
+  "name": "PENSIÓNATE",
+  "description": "Programa exclusivo de fondos de ahorro para el retiro diseñado para asegurar tu vejez y patrimonio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
